@@ -1,0 +1,20 @@
+# Simulation and generated build outputs
+build/
+*.vcd
+*.fst
+*.log
+*.jou
+*.str
+
+# OpenROAD outputs
+results/*
+!results/asic_demo_counter.gds
+reports/
+logs/
+objects/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
